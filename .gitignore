@@ -1,0 +1,33 @@
+# Unreal Engine: archivos generados 
+Binaries/ 
+DerivedDataCache/ 
+Intermediate/ 
+Saved/ 
+# Visual Studio 
+.vs/ 
+*.sln 
+*.VC.db 
+*.VC.opendb 
+*.sdf 
+*.opensdf 
+*.suo 
+*.user 
+*.userprefs 
+# VS Code 
+.vscode/ 
+# JetBrains 
+.idea/ 
+# Compilación y depuración 
+*.pdb 
+*.obj 
+*.iobj 
+*.ipdb 
+*.log 
+# Sistema operativo 
+.DS_Store 
+Thumbs.db 
+Desktop.ini 
+# Archivos temporales 
+*.tmp 
+*.temp 
+*~
